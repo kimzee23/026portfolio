@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kazeem Kolajo | Backend Engineer</title>
+<meta name="description" content="Kazeem Kolajo is a backend engineer in Lagos building secure Java and Python microservices, and shipping frontend work too. Open to remote roles.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A0%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root,[data-theme=dark]{--bg:#0e141b;--sf:#151d27;--ink:#dde6ee;--mut:#8fa1b3;--line:#263341;--ac:#5fd3a8;--k:#7fb6ff;--s:#e5b567;--sig:#e5b567}
+[data-theme=light]{--bg:#f3f6f9;--sf:#fff;--ink:#14212c;--mut:#4d6071;--line:#cbd6df;--ac:#0b7a64;--k:#1f5fbf;--s:#8a5a00;--sig:#a8700a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;margin:0;line-height:1.1}
+a{color:var(--ac);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.w{max-width:1060px;margin:0 auto;padding:0 24px}
+.mono,code,.chips li,.fl button{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 0;flex-wrap:wrap}
+header b{font:800 19px "Bricolage Grotesque",sans-serif}
+nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15.5px}nav a:hover{color:var(--ac)}
+#tg{background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:6px 12px;font:500 14px "JetBrains Mono",monospace;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center;padding:56px 0 20px}
+h1{font-size:clamp(36px,6vw,66px);font-weight:800;letter-spacing:-.02em}
+.lead{color:var(--mut);font-size:19px;max-width:48ch;margin:22px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:500;text-decoration:none;border:2px solid var(--ac);color:var(--ac)}
+.btn.m{background:var(--ac);color:var(--bg)}
+.win{background:var(--sf);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.bar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid var(--line);font:400 13px "JetBrains Mono",monospace;color:var(--mut)}
+.bar i{width:11px;height:11px;border-radius:50%;background:var(--line)}.bar span{margin-left:10px}
+pre{margin:0;padding:18px 20px;overflow-x:auto;font:400 14.5px/1.75 "JetBrains Mono",monospace;color:var(--ink)}
+.k{color:var(--k)}.s{color:var(--s)}.c{color:var(--mut)}
+section{padding:80px 0 0}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:8px}
+.sub{color:var(--mut);margin:0 0 26px;max-width:60ch}
+.sys{background:var(--sf);border:1px solid var(--line);border-radius:10px;padding:18px 18px 14px}
+.sys svg{width:100%;height:auto;display:block}
+.e{fill:none;stroke:var(--line);stroke-width:2.5}.e.v{stroke:var(--sig);stroke-dasharray:7 6}
+.n rect{fill:var(--bg);stroke:var(--line);stroke-width:2;transition:stroke .15s}
+.n text{fill:var(--ink);font:500 16px "JetBrains Mono",monospace;text-anchor:middle;pointer-events:none}
+.n{cursor:pointer}.n:hover rect,.n[aria-pressed=true] rect{stroke:var(--ac);stroke-width:3.5}
+#cap{margin:6px 0 0;padding-top:12px;border-top:1px solid var(--line);min-height:3.2em;max-width:70ch}
+.log{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.log li{position:relative;margin:0 0 30px;max-width:70ch}
+.log li::before{content:"";position:absolute;left:-30px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--ac)}
+.log time{font:400 14px "JetBrains Mono",monospace;color:var(--mut)}
+.log h3{font-size:21px;margin:2px 0 8px}.log ul{margin:0;padding-left:20px}.log ul li{margin:0 0 6px}.log ul li::before{display:none}
+.log ul li{position:static}
+.fl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.fl button{background:none;border:1px solid var(--line);color:var(--ink);padding:7px 14px;border-radius:6px;font-size:14px;cursor:pointer}
+.fl button[aria-pressed=true]{border-color:var(--ac);color:var(--ac)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.p{background:var(--sf);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.p[hidden]{display:none}
+.p h3{font-size:20px}.p p{margin:0;color:var(--mut);font-size:15.5px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.chips li{font-size:12.5px;border:1px solid var(--line);border-radius:4px;padding:2px 8px;color:var(--mut)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.cols .win{padding:18px 20px}.cols h3{font-size:19px;margin-bottom:12px}
+.ct p{max-width:56ch;font-size:19px;margin:0 0 20px}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+footer{padding:60px 0 36px;color:var(--mut);font-size:14.5px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="w">
+<header><b>Kazeem Kolajo</b>
+<nav aria-label="Sections"><a href="#build">How I build</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#contact">Contact</a><button id="tg" type="button" aria-label="Switch colour theme">light</button></nav></header>
+
+<main>
+<div class="hero">
+<div>
+<h1>Backend engineer who also ships the frontend.</h1>
+<p class="lead">I build secure Java and Python microservices at Labs by Semicolon, and I’ve built and shipped web interfaces for real clients. Based in Lagos, open to remote roles.</p>
+<div class="btns"><a class="btn m" href="#projects">See my projects</a><a class="btn" href="cv/Kazeem_Kolajo_CV.pdf">Download CV</a></div>
+</div>
+<div class="win" aria-label="Summary written as code">
+<div class="bar"><i></i><i></i><i></i><span>kazeem.ts</span></div>
+<pre><code><span class="k">const</span> kazeem = {
+  role: <span class="s">"Backend Engineer"</span>,
+  team: <span class="s">"Labs by Semicolon (Enum)"</span>,
+  languages: [<span class="s">"Java"</span>, <span class="s">"Python"</span>, <span class="s">"JavaScript"</span>],
+  frameworks: [<span class="s">"Spring Boot"</span>, <span class="s">"FastAPI"</span>,
+    <span class="s">"Django"</span>, <span class="s">"Next.js"</span>],
+  security: [<span class="s">"OAuth2"</span>, <span class="s">"Keycloak"</span>, <span class="s">"RBAC"</span>],
+  events: <span class="s">"Apache Pulsar"</span>,
+  location: <span class="s">"Lagos, Nigeria"</span>,
+  openToRemote: <span class="k">true</span>,
+};</code></pre></div>
+</div>
+
+<section id="build">
+<h2>How I build a service</h2>
+<p class="sub">Select any part to see what I do there.</p>
+<div class="sys">
+<svg viewBox="0 0 900 290" role="group" aria-label="Diagram of a typical service: client, auth, API service, database, Pulsar topic and worker">
+<path class="e" d="M150 150H190"/><path class="e" d="M330 150H370"/>
+<path class="e" d="M510 150C540 150 540 68 570 68"/>
+<path class="e v" d="M510 150C540 150 540 208 570 208"/><path class="e v" d="M710 208H750"/>
+<g class="n" tabindex="0" role="button" aria-pressed="false" data-t="Web and mobile apps call REST APIs. I write the contracts and the documentation behind them."><rect x="10" y="122" width="140" height="56" rx="8"/><text x="80" y="156">Client</text></g>
+<g class="n" tabindex="0" role="button" aria-pressed="false" data-t="OAuth2 and Keycloak sign-in, JWT tokens, and role-based access control checked on every endpoint."><rect x="190" y="122" width="140" height="56" rx="8"/><text x="260" y="156">Auth</text></g>
+<g class="n" tabindex="0" role="button" aria-pressed="false" data-t="Spring Boot or FastAPI services with a clean layered structure, covered by unit and integration tests."><rect x="370" y="122" width="140" height="56" rx="8"/><text x="440" y="156">API service</text></g>
+<g class="n" tabindex="0" role="button" aria-pressed="false" data-t="PostgreSQL and MongoDB schemas and queries designed around how the data is actually read."><rect x="570" y="40" width="140" height="56" rx="8"/><text x="640" y="74">Database</text></g>
+<g class="n" tabindex="0" role="button" aria-pressed="false" data-t="Events on Apache Pulsar let services react to each other without waiting on each other."><rect x="570" y="180" width="140" height="56" rx="8"/><text x="640" y="214">Pulsar topic</text></g>
+<g class="n" tabindex="0" role="button" aria-pressed="false" data-t="Background consumers take slow or retryable work off the request path, and services ship in Docker containers."><rect x="750" y="180" width="140" height="56" rx="8"/><text x="820" y="214">Worker</text></g>
+</svg>
+<p id="cap" aria-live="polite">Solid lines are requests. Dashed lines are events.</p>
+</div>
+</section>
+
+<section id="work">
+<h2>Work</h2>
+<p class="sub">Most recent first.</p>
+<ol class="log">
+<li><time>2025 to present</time><h3>Backend Engineer, Labs by Semicolon (Enum Team)</h3>
+<ul><li>Build and maintain the microservices behind the Enumverse platform in Java and Spring Boot.</li>
+<li>Implemented OAuth2 and Keycloak authentication with role-based access control, and event-driven workflows on Apache Pulsar.</li>
+<li>Added date filtering, sorting and reset to the program cohort list endpoint.</li>
+<li>Added server-side validation so unsupported file types, such as .exe, are rejected on file-upload answers.</li></ul></li>
+<li><time>2024 to present</time><h3>Graphic Designer and Digital Media Manager, Susmine Beauty Lounge</h3>
+<ul><li>Design digital campaigns and marketing materials that improve online engagement.</li></ul></li>
+<li><time>2020 to 2022</time><h3>Software Engineering Instructor and Backend Developer, Gazar Tech</h3>
+<ul><li>Taught backend engineering, REST APIs and relational database design, and built internal automation tools.</li></ul></li>
+<li><time>2018 to 2020</time><h3>Frontend Engineer and Video Editor, RealTech</h3>
+<ul><li>Built responsive client websites in HTML, CSS and JavaScript, and produced promotional video content.</li></ul></li>
+</ol>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p class="sub">Backend systems, frontend builds, and the full applications in between.</p>
+<div class="fl" role="group" aria-label="Filter projects">
+<button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="backend" aria-pressed="false">Backend</button><button type="button" data-f="frontend" aria-pressed="false">Frontend</button><button type="button" data-f="full" aria-pressed="false">Full-stack</button></div>
+<div class="grid">
+<article class="p" data-c="full"><h3>Enumverse</h3><p>A platform where talent can learn, get certified and get matched with jobs. I work on its Java backend: services, authentication and event-driven workflows.</p><ul class="chips"><li>Java</li><li>Spring Boot</li><li>Next.js</li></ul><a href="https://beta.enumverse.com/">Visit the site</a></article>
+<article class="p" data-c="backend"><h3>Microservices e-commerce platform</h3><p>Separate services for authentication, products and orders, connected by asynchronous events, with JWT and OAuth2 access control.</p><ul class="chips"><li>Java</li><li>FastAPI</li><li>MongoDB</li><li>Pulsar</li><li>Docker</li></ul><a href="https://github.com/kimzee23">See it on GitHub</a></article>
+<article class="p" data-c="backend"><h3>Hotel management backend</h3><p>A layered backend for reservations, rooms and customer bookings, with REST APIs and tuned reservation queries.</p><ul class="chips"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li></ul><a href="https://github.com/kimzee23">See it on GitHub</a></article>
+<article class="p" data-c="full"><h3>Expense tracker</h3><p>A web app to record expenses, set budgets and track spending.</p><ul class="chips"><li>Flask</li><li>MongoDB</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><a href="https://expensetracker-0lwr.onrender.com/">Open the app</a></article>
+<article class="p" data-c="full"><h3>United Nation of Hair</h3><p>A marketplace for hair products with advertising, a nearby-salon finder and business-to-business trade.</p><ul class="chips"><li>Django</li><li>Next.js</li><li>PostgreSQL</li></ul><a href="https://unitednationofhair-zeta.vercel.app/">Visit the site</a></article>
+<article class="p" data-c="full"><h3>Cycle tracker</h3><p>Tracks menstrual cycles, predicts the next period, shows fertile and safe days, and offers pregnancy support and blood group information.</p><ul class="chips"><li>Flask</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><a href="https://menstrationcheck.onrender.com/">Open the app</a></article>
+<article class="p" data-c="frontend"><h3>NearbyShopIt</h3><p>An online store front end with product management, user accounts and payment integration.</p><ul class="chips"><li>React</li><li>Chakra UI</li></ul><a href="https://nearbyshopit.netlify.app/">Visit the site</a></article>
+<article class="p" data-c="frontend"><h3>Terminal portfolio</h3><p>A portfolio that works like a terminal: you type what you want to see.</p><ul class="chips"><li>React</li><li>Chakra UI</li></ul><a href="https://kolajoportfilo.netlify.app/">Try it</a></article>
+<article class="p" data-c="frontend"><h3>Taurus Integrated Projects</h3><p>Company website for a Nigerian occupational health, safety, environment and quality consultancy.</p><ul class="chips"><li>WordPress</li><li>Figma</li></ul><a href="https://taurusprojects.com.ng/">Visit the site</a></article>
+</div>
+</section>
+
+<section id="stack">
+<h2>Stack</h2>
+<p class="sub">What I use day to day.</p>
+<div class="cols">
+<div class="win"><h3>Backend</h3><ul class="chips"><li>Java</li><li>Spring Boot</li><li>Python</li><li>FastAPI</li><li>Flask</li><li>Django</li><li>REST</li><li>Hibernate</li><li>OAuth2</li><li>Keycloak</li><li>JWT</li></ul></div>
+<div class="win"><h3>Frontend</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Chakra UI</li><li>Tailwind</li><li>Figma</li></ul></div>
+<div class="win"><h3>Data and delivery</h3><ul class="chips"><li>PostgreSQL</li><li>MongoDB</li><li>MySQL</li><li>Apache Pulsar</li><li>Docker</li><li>Git</li><li>CI/CD</li><li>Pytest</li></ul></div>
+</div>
+</section>
+
+<section id="contact" class="ct">
+<h2>Contact</h2>
+<p>I’m looking for a remote backend role where I can own services end to end. Email is the fastest way to reach me.</p>
+<div class="btns"><a class="btn m" href="mailto:kolajokazeem1@gmail.com">kolajokazeem1@gmail.com</a><a class="btn" href="https://github.com/kimzee23">GitHub</a><a class="btn" href="https://linkedin.com/in/oluwagazar">LinkedIn</a><a class="btn" href="cv/Kazeem_Kolajo_CV.pdf">CV (PDF)</a></div>
+</section>
+</main>
+<footer>Kazeem Kolajo, Lagos, Nigeria (GMT+1)</footer>
+</div>
+<script>
+(function(){
+var d=document,r=d.documentElement,tg=d.getElementById('tg');
+function setT(t){r.setAttribute('data-theme',t);tg.textContent=t==='dark'?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}}
+var st=null;try{st=localStorage.getItem('theme')}catch(e){}
+if(!st&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)st='light';
+if(st)setT(st);
+tg.onclick=function(){setT(r.getAttribute('data-theme')==='dark'?'light':'dark')};
+var nodes=d.querySelectorAll('.n'),cap=d.getElementById('cap');
+function pick(n){nodes.forEach(function(x){x.setAttribute('aria-pressed',x===n?'true':'false')});cap.textContent=n.getAttribute('data-t')}
+nodes.forEach(function(n){['click','mouseenter','focus'].forEach(function(e){n.addEventListener(e,function(){pick(n)})});
+n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(n)}})});
+var fb=d.querySelectorAll('.fl button'),ps=d.querySelectorAll('.p');
+fb.forEach(function(b){b.onclick=function(){fb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+var f=b.getAttribute('data-f');ps.forEach(function(p){p.hidden=!(f==='all'||p.getAttribute('data-c')===f)})}});
+})();
+</script>
+</body>
+</html>
